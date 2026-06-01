@@ -1,0 +1,6 @@
+@ativ_11._05_HostAddress = http://localhost:5246
+
+GET {{ativ_11._05_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
