@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ativ 11.05")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e193dfed076b20ce84e0f18addc3e41cb9a3f9a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87a98030ec527c6818a6920b8837b023b877f127")]
 [assembly: System.Reflection.AssemblyProductAttribute("ativ 11.05")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ativ 11.05")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

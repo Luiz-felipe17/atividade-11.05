@@ -5,10 +5,10 @@ using System.Threading.Tasks;
 
 namespace ativ_11._05.Models
 {
-    public class Livros
+ public class Carro
     {
         public int Id { get; set; }
-        public string Titulo { get; set; } = string.Empty;
-        public string Autor { get; set; } = string.Empty;
+        public string Modelo { get; set; }= string.Empty;
+        public string Marca { get; set; }= string.Empty;
     }
 }
